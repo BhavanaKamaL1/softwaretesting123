@@ -1,0 +1,20 @@
+package assignments;
+
+public class Vowels {
+
+	public static void main(String[] args) {
+		
+		String a = "BTS and BLACKPINK are korean music bands";
+		int count = 0;
+		
+		for(int i = 0; i<a.length();i++) {
+			char ch=a.charAt(i);
+			
+			if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u') {
+				count++;
+			}
+		}
+		System.out.println("number of vowels: " +count);
+	}
+
+}
